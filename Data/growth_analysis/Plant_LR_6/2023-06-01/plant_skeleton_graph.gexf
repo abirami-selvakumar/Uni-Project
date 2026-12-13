@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-03">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="edge_type" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="z" type="double" />
+    </attributes>
+    <nodes>
+      <node id="0" label="0">
+        <attvalues>
+          <attvalue for="0" value="stem_base" />
+          <attvalue for="1" value="-0.011931280169752803" />
+        </attvalues>
+      </node>
+      <node id="1" label="1">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-5.7882677885846895e-05" />
+        </attvalues>
+      </node>
+      <node id="2" label="2">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.0028036354508245384" />
+        </attvalues>
+      </node>
+      <node id="3" label="3">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.017234808714297757" />
+        </attvalues>
+      </node>
+      <node id="4" label="4">
+        <attvalues>
+          <attvalue for="0" value="stem_top" />
+          <attvalue for="1" value="0.01923242822371456" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="0" target="1" id="0" weight="0.012248989346980158">
+        <attvalues>
+          <attvalue for="2" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="2" id="1" weight="0.004362987921778912">
+        <attvalues>
+          <attvalue for="2" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="2" target="3" id="2" weight="0.014505949167071716">
+        <attvalues>
+          <attvalue for="2" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="4" id="3" weight="0.002019429411301508">
+        <attvalues>
+          <attvalue for="2" value="stem" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,4075 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-03">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="edge_type" type="string" />
+      <attribute id="4" title="leaf_id" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="z" type="double" />
+      <attribute id="2" title="leaf_id" type="long" />
+    </attributes>
+    <nodes>
+      <node id="0" label="0">
+        <attvalues>
+          <attvalue for="0" value="stem_base" />
+          <attvalue for="1" value="-0.21043309009357375" />
+        </attvalues>
+      </node>
+      <node id="1" label="1">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.20315501089312504" />
+        </attvalues>
+      </node>
+      <node id="2" label="2">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.19545622754262013" />
+        </attvalues>
+      </node>
+      <node id="3" label="3">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.18733674004205908" />
+        </attvalues>
+      </node>
+      <node id="4" label="4">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.17845107346139882" />
+        </attvalues>
+      </node>
+      <node id="5" label="5">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.16966002878981135" />
+        </attvalues>
+      </node>
+      <node id="6" label="6">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.1619570591594123" />
+        </attvalues>
+      </node>
+      <node id="7" label="7">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.15276272404663982" />
+        </attvalues>
+      </node>
+      <node id="8" label="8">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.14568650925567506" />
+        </attvalues>
+      </node>
+      <node id="9" label="9">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.13887365182351014" />
+        </attvalues>
+      </node>
+      <node id="10" label="10">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.13069315595821107" />
+        </attvalues>
+      </node>
+      <node id="11" label="11">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.12222071718852136" />
+        </attvalues>
+      </node>
+      <node id="12" label="12">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.11449442287893247" />
+        </attvalues>
+      </node>
+      <node id="13" label="13">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.10474987467634383" />
+        </attvalues>
+      </node>
+      <node id="14" label="14">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.09696355042012986" />
+        </attvalues>
+      </node>
+      <node id="15" label="15">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.08970682511950179" />
+        </attvalues>
+      </node>
+      <node id="16" label="16">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.08096170818768078" />
+        </attvalues>
+      </node>
+      <node id="17" label="17">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.07380127650960847" />
+        </attvalues>
+      </node>
+      <node id="18" label="18">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.06750319151125198" />
+        </attvalues>
+      </node>
+      <node id="19" label="19">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.05878912995130212" />
+        </attvalues>
+      </node>
+      <node id="20" label="20">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.049301966224516415" />
+        </attvalues>
+      </node>
+      <node id="21" label="21">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.03817273688643719" />
+        </attvalues>
+      </node>
+      <node id="22" label="22">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.026808520282821546" />
+        </attvalues>
+      </node>
+      <node id="23" label="23">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.0180909715043659" />
+        </attvalues>
+      </node>
+      <node id="24" label="24">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.009581728841262033" />
+        </attvalues>
+      </node>
+      <node id="25" label="25">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="-0.002366845368238427" />
+        </attvalues>
+      </node>
+      <node id="26" label="26">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.004717327133891149" />
+        </attvalues>
+      </node>
+      <node id="27" label="27">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.013883412309030906" />
+        </attvalues>
+      </node>
+      <node id="28" label="28">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.024463208452281063" />
+        </attvalues>
+      </node>
+      <node id="29" label="29">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.0360684111426372" />
+        </attvalues>
+      </node>
+      <node id="30" label="30">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.04696551705395055" />
+        </attvalues>
+      </node>
+      <node id="31" label="31">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.05547887795756565" />
+        </attvalues>
+      </node>
+      <node id="32" label="32">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.06136128195849663" />
+        </attvalues>
+      </node>
+      <node id="33" label="33">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.06840584570164225" />
+        </attvalues>
+      </node>
+      <node id="34" label="34">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.07644667883148344" />
+        </attvalues>
+      </node>
+      <node id="35" label="35">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.08556212687550746" />
+        </attvalues>
+      </node>
+      <node id="36" label="36">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.09291741460108363" />
+        </attvalues>
+      </node>
+      <node id="37" label="37">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.1011847717097839" />
+        </attvalues>
+      </node>
+      <node id="38" label="38">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.10735148998786889" />
+        </attvalues>
+      </node>
+      <node id="39" label="39">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.11900279625442073" />
+        </attvalues>
+      </node>
+      <node id="40" label="40">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.13213035662435774" />
+        </attvalues>
+      </node>
+      <node id="41" label="41">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.1465753679771232" />
+        </attvalues>
+      </node>
+      <node id="42" label="42">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.15761434297814356" />
+        </attvalues>
+      </node>
+      <node id="43" label="43">
+        <attvalues>
+          <attvalue for="0" value="stem" />
+          <attvalue for="1" value="0.16720938217381773" />
+        </attvalues>
+      </node>
+      <node id="44" label="44">
+        <attvalues>
+          <attvalue for="0" value="stem_top" />
+          <attvalue for="1" value="0.17536048556414557" />
+        </attvalues>
+      </node>
+      <node id="45" label="45">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="46" label="46">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="47" label="47">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="48" label="48">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="49" label="49">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="50" label="50">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="51" label="51">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="52" label="52">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="53" label="53">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="54" label="54">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="55" label="55">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="56" label="56">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="57" label="57">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="58" label="58">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="59" label="59">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="60" label="60">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="61" label="61">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="62" label="62">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="63" label="63">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="64" label="64">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="65" label="65">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="66" label="66">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="67" label="67">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="68" label="68">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="69" label="69">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="70" label="70">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="71" label="71">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="72" label="72">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="73" label="73">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="74" label="74">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="75" label="75">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="76" label="76">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="77" label="77">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="78" label="78">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="79" label="79">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="80" label="80">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="81" label="81">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="82" label="82">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="83" label="83">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="84" label="84">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="85" label="85">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="86" label="86">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="87" label="87">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="88" label="88">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="89" label="89">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="90" label="90">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="91" label="91">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="92" label="92">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="93" label="93">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="94" label="94">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="95" label="95">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="96" label="96">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="97" label="97">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="98" label="98">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="99" label="99">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="100" label="100">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="101" label="101">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="102" label="102">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="103" label="103">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="104" label="104">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="105" label="105">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="106" label="106">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="107" label="107">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="108" label="108">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="109" label="109">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="110" label="110">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="111" label="111">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="112" label="112">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="113" label="113">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="114" label="114">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="115" label="115">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="116" label="116">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="117" label="117">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="118" label="118">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="119" label="119">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="120" label="120">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="121" label="121">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="122" label="122">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="123" label="123">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="124" label="124">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="125" label="125">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="126" label="126">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="127" label="127">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="128" label="128">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="129" label="129">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="130" label="130">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="131" label="131">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="132" label="132">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="133" label="133">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="134" label="134">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="135" label="135">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="136" label="136">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="137" label="137">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="138" label="138">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="139" label="139">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="140" label="140">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="141" label="141">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="142" label="142">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="143" label="143">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="144" label="144">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="145" label="145">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="146" label="146">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="147" label="147">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="148" label="148">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="149" label="149">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="150" label="150">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="151" label="151">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="152" label="152">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="153" label="153">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="154" label="154">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="155" label="155">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="156" label="156">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="157" label="157">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="158" label="158">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="159" label="159">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="160" label="160">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="161" label="161">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="162" label="162">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="163" label="163">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="164" label="164">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="165" label="165">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="166" label="166">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="167" label="167">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="168" label="168">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="169" label="169">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="170" label="170">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="171" label="171">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="172" label="172">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="173" label="173">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="174" label="174">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="175" label="175">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="176" label="176">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="177" label="177">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="178" label="178">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="179" label="179">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="180" label="180">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="181" label="181">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="182" label="182">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="183" label="183">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="184" label="184">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="185" label="185">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="186" label="186">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="187" label="187">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="188" label="188">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="189" label="189">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="190" label="190">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="191" label="191">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="192" label="192">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="193" label="193">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="194" label="194">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="195" label="195">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="196" label="196">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="197" label="197">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="198" label="198">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="199" label="199">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="200" label="200">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="201" label="201">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="202" label="202">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="203" label="203">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="204" label="204">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="205" label="205">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="206" label="206">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="207" label="207">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="208" label="208">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="209" label="209">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="210" label="210">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="211" label="211">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="212" label="212">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="213" label="213">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="214" label="214">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="215" label="215">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="216" label="216">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="217" label="217">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="218" label="218">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="219" label="219">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="220" label="220">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="221" label="221">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="222" label="222">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="223" label="223">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="224" label="224">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="225" label="225">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="226" label="226">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="227" label="227">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="228" label="228">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="229" label="229">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="230" label="230">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="231" label="231">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="232" label="232">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="233" label="233">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="234" label="234">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="235" label="235">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="236" label="236">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="237" label="237">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="238" label="238">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="239" label="239">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="240" label="240">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="241" label="241">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="242" label="242">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="243" label="243">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="244" label="244">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="245" label="245">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="246" label="246">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="247" label="247">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="248" label="248">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="249" label="249">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="250" label="250">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="251" label="251">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="252" label="252">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="253" label="253">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="254" label="254">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="255" label="255">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="256" label="256">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="257" label="257">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="258" label="258">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="259" label="259">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="260" label="260">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="261" label="261">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="262" label="262">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="263" label="263">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="264" label="264">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="265" label="265">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="266" label="266">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="267" label="267">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="268" label="268">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="269" label="269">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="270" label="270">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="271" label="271">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="272" label="272">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="273" label="273">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="274" label="274">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="275" label="275">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="276" label="276">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="277" label="277">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="278" label="278">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="279" label="279">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="280" label="280">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="281" label="281">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="282" label="282">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="283" label="283">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="284" label="284">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="285" label="285">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="286" label="286">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="287" label="287">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="288" label="288">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="289" label="289">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="290" label="290">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="291" label="291">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="292" label="292">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="293" label="293">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="294" label="294">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="295" label="295">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="296" label="296">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="297" label="297">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="298" label="298">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="299" label="299">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="300" label="300">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="301" label="301">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="302" label="302">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="303" label="303">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="304" label="304">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="305" label="305">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="306" label="306">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="307" label="307">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="308" label="308">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="309" label="309">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="310" label="310">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="311" label="311">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="312" label="312">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="313" label="313">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="314" label="314">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="315" label="315">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="316" label="316">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="317" label="317">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="318" label="318">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="319" label="319">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="320" label="320">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="321" label="321">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="322" label="322">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="323" label="323">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="324" label="324">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="325" label="325">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="326" label="326">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="327" label="327">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="328" label="328">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="329" label="329">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="330" label="330">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="331" label="331">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="332" label="332">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="333" label="333">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="334" label="334">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="335" label="335">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="336" label="336">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="337" label="337">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="338" label="338">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="339" label="339">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="340" label="340">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="341" label="341">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="0" target="1" id="0" weight="0.012744008156111672">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="2" id="1" weight="0.010621190264853256">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="294" id="2" weight="0.020094514800395417">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="2" target="3" id="3" weight="0.009277516609619814">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="4" id="4" weight="0.009704431688714254">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="4" target="5" id="5" weight="0.009607823143052368">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="5" target="6" id="6" weight="0.008652320518488988">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="6" target="7" id="7" weight="0.009509049543974718">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="7" target="8" id="8" weight="0.007540081302900809">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="8" target="9" id="9" weight="0.006844294069199331">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="8" target="319" id="10" weight="0.0546370395909896">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="9" target="10" id="11" weight="0.008582369243432208">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="10" target="11" id="12" weight="0.010377514587958415">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="12" id="13" weight="0.009280727273029022">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="13" id="14" weight="0.010905786436238633">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="14" id="15" weight="0.008144065385450048">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="189" id="16" weight="0.04935880869495524">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="262" id="17" weight="0.05020624745410365">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="15" id="18" weight="0.009236096487150574">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="16" id="19" weight="0.011880136734625317">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="17" id="20" weight="0.00986359509954461">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="18" id="21" weight="0.008094237432804628">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="220" id="22" weight="0.05386983054757376">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="19" id="23" weight="0.008731936316546299">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="45" id="24" weight="0.0517863227671038">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="302" id="25" weight="0.09292226192973826">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="335" id="26" weight="0.06547475492408798">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="20" id="27" weight="0.010153765420155572">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="20" target="21" id="28" weight="0.012817084460751818">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="22" id="29" weight="0.01273873995642915">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="22" target="23" id="30" weight="0.010439332282072694">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="22" target="340" id="31" weight="0.09959978321010135">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="10" />
+        </attvalues>
+      </edge>
+      <edge source="23" target="24" id="32" weight="0.009236568570887529">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="24" target="25" id="33" weight="0.007955083918006655">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="25" target="26" id="34" weight="0.008174692366670741">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="26" target="27" id="35" weight="0.00963929791482195">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="27" target="28" id="36" weight="0.010981573427285505">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="27" target="109" id="37" weight="0.04025639093997133">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="28" target="29" id="38" weight="0.011859557323787727">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="28" target="148" id="39" weight="0.04922459238231969">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="29" target="30" id="40" weight="0.011193670278925878">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="30" target="31" id="41" weight="0.008609573771727035">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="32" id="42" weight="0.006017002636178186">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="33" id="43" weight="0.0072167983766192444">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="34" id="44" weight="0.008403935343882389">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="35" id="45" weight="0.009658782481888992">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="36" id="46" weight="0.007961387477402668">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="37" id="47" weight="0.00922579401620716">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="37" target="38" id="48" weight="0.008046094878089728">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="38" target="39" id="49" weight="0.013096351427326937">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="39" target="40" id="50" weight="0.015772096418516898">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="40" target="41" id="51" weight="0.015982736940751807">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="41" target="42" id="52" weight="0.011567167598369264">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="42" target="43" id="53" weight="0.012327230854068798">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="43" target="44" id="54" weight="0.01504940650399629">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="45" target="46" id="55" weight="0.005001388524826797">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="46" target="47" id="56" weight="0.004811733493118415">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="47" target="48" id="57" weight="0.006684351396841928">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="48" target="49" id="58" weight="0.006443666382527659">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="49" target="50" id="59" weight="0.002046338234441933">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="50" target="51" id="60" weight="0.008154753079455098">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="52" id="61" weight="0.007516648048476878">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="53" id="62" weight="0.0042646806354147615">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="54" id="63" weight="0.0064684059897067">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="54" target="55" id="64" weight="0.003977366661862974">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="55" target="56" id="65" weight="0.007549834292295413">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="56" target="57" id="66" weight="0.00521749214810215">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="57" target="58" id="67" weight="0.0068906805868872885">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="58" target="59" id="68" weight="0.007543368498415218">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="59" target="60" id="69" weight="0.003595599140118307">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="60" target="61" id="70" weight="0.005486093637575619">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="62" id="71" weight="0.005304119144899838">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="63" id="72" weight="0.007112684302908133">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="64" id="73" weight="0.006982244466716507">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="65" id="74" weight="0.00788501543268633">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="66" id="75" weight="0.00562209847344588">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="66" target="67" id="76" weight="0.0046142895863777724">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="67" target="68" id="77" weight="0.0045644477268121375">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="68" target="69" id="78" weight="0.0058767959676028535">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="69" target="70" id="79" weight="0.006502536200558412">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="70" target="71" id="80" weight="0.008152054168327432">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="72" id="81" weight="0.006430703611784961">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="73" id="82" weight="0.008007967907205996">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="74" id="83" weight="0.008427468224768931">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="75" id="84" weight="0.007553202943267184">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="76" id="85" weight="0.008357328740597214">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="77" id="86" weight="0.0056518082796591165">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="77" target="78" id="87" weight="0.008616136301912871">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="78" target="79" id="88" weight="0.004370729370523613">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="79" target="80" id="89" weight="0.006159265865427485">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="80" target="81" id="90" weight="0.003435278794522959">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="82" id="91" weight="0.008470916996407467">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="83" id="92" weight="0.008746813855300507">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="83" target="84" id="93" weight="0.006703828798377744">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="84" target="85" id="94" weight="0.005568817397801941">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="85" target="86" id="95" weight="0.007693175267650239">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="86" target="87" id="96" weight="0.005880882138853422">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="87" target="88" id="97" weight="0.004442661852377065">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="88" target="89" id="98" weight="0.005659445415050922">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="89" target="90" id="99" weight="0.005356154773057671">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="90" target="91" id="100" weight="0.00811233606091051">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="92" id="101" weight="0.008203563022731317">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="93" id="102" weight="0.006230488084235232">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="94" id="103" weight="0.007130383831387517">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="95" id="104" weight="0.00620769007320738">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="95" target="96" id="105" weight="0.006143537768287975">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="97" id="106" weight="0.008269783109244143">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="97" target="98" id="107" weight="0.0065346624888534734">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="98" target="99" id="108" weight="0.0028382310545873968">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="99" target="100" id="109" weight="0.0054083271859575715">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="100" target="101" id="110" weight="0.006655824317993656">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="101" target="102" id="111" weight="0.003628824521325195">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="102" target="103" id="112" weight="0.00752309370419963">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="103" target="104" id="113" weight="0.003500000000002501">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="104" target="105" id="114" weight="0.01118033988367688">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="105" target="106" id="115" weight="0.0026925824211920576">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="106" target="107" id="116" weight="0.009861541434517035">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="107" target="108" id="117" weight="0.023162619563247878">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="109" target="110" id="118" weight="0.004961177254288806">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="110" target="111" id="119" weight="0.008240419449173567">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="111" target="112" id="120" weight="0.00789998238929854">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="112" target="113" id="121" weight="0.0063688699579745375">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="113" target="114" id="122" weight="0.0030279049504229414">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="114" target="115" id="123" weight="0.007020912300406279">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="115" target="116" id="124" weight="0.005386712206942456">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="116" target="117" id="125" weight="0.005415439297793183">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="117" target="118" id="126" weight="0.004761265105043124">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="118" target="119" id="127" weight="0.006229967693583183">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="119" target="120" id="128" weight="0.007280109736343988">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="120" target="121" id="129" weight="0.004301162762010335">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="121" target="122" id="130" weight="0.006726295737229217">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="122" target="123" id="131" weight="0.004816962412594268">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="123" target="124" id="132" weight="0.003932223747479379">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="124" target="125" id="133" weight="0.005640462316793527">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="125" target="126" id="134" weight="0.005464160875950768">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="126" target="127" id="135" weight="0.005563366863682564">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="127" target="128" id="136" weight="0.0064643375146785035">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="128" target="129" id="137" weight="0.0075313940189392315">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="129" target="130" id="138" weight="0.005656854054556617">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="130" target="131" id="139" weight="0.0072277243652618395">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="131" target="132" id="140" weight="0.004377100517968712">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="132" target="133" id="141" weight="0.008362964481793668">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="133" target="134" id="142" weight="0.005466570747441668">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="134" target="135" id="143" weight="0.007051405176959253">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="135" target="136" id="144" weight="0.006700800432218928">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="136" target="137" id="145" weight="0.004588180110030564">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="137" target="138" id="146" weight="0.008065185697366388">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="138" target="139" id="147" weight="0.0021150415657666577">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="139" target="140" id="148" weight="0.008198058541182105">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="140" target="141" id="149" weight="0.006077851211089673">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="141" target="142" id="150" weight="0.007300958743131602">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="142" target="143" id="151" weight="0.006429596585282971">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="143" target="144" id="152" weight="0.0074361981200179944">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="144" target="145" id="153" weight="0.008191325579193411">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="145" target="146" id="154" weight="0.008636869833416902">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="146" target="147" id="155" weight="0.011281822234927557">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="148" target="149" id="156" weight="0.0026822461628620395">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="149" target="150" id="157" weight="0.009104333592733537">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="150" target="151" id="158" weight="0.008037927304509009">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="151" target="152" id="159" weight="0.007024458687114853">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="152" target="153" id="160" weight="0.0032264487800212267">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="153" target="154" id="161" weight="0.0051234755949338346">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="154" target="155" id="162" weight="0.007889866763331666">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="155" target="156" id="163" weight="0.007681145942953487">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="156" target="157" id="164" weight="0.006239450814716552">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="157" target="158" id="165" weight="0.007311433931479233">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="158" target="159" id="166" weight="0.007478161666840905">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="159" target="160" id="167" weight="0.0028759548613652318">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="160" target="161" id="168" weight="0.006119209360189113">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="161" target="162" id="169" weight="0.004112852270799185">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="162" target="163" id="170" weight="0.0061522354123637385">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="163" target="164" id="171" weight="0.003205464155656035">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="164" target="165" id="172" weight="0.007102037938567437">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="165" target="166" id="173" weight="0.004515893106131314">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="166" target="167" id="174" weight="0.00675439873334185">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="167" target="168" id="175" weight="0.007258137049371022">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="168" target="169" id="176" weight="0.006241884396295355">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="169" target="170" id="177" weight="0.008658567153034332">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="170" target="171" id="178" weight="0.009249713575390197">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="171" target="172" id="179" weight="0.008302568140437777">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="172" target="173" id="180" weight="0.006901841627760251">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="173" target="174" id="181" weight="0.003270278412598319">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="174" target="175" id="182" weight="0.006393160494215713">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="175" target="176" id="183" weight="0.007720895145417367">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="176" target="177" id="184" weight="0.007211950011239662">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="177" target="178" id="185" weight="0.006658077785563732">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="178" target="179" id="186" weight="0.0056727417927654655">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="179" target="180" id="187" weight="0.004406586110847428">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="180" target="181" id="188" weight="0.005296744283745216">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="181" target="182" id="189" weight="0.007316249017593762">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="182" target="183" id="190" weight="0.007474772383547307">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="183" target="184" id="191" weight="0.008068388247733193">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="184" target="185" id="192" weight="0.004859583885084478">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="185" target="186" id="193" weight="0.0067371276027146905">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="186" target="187" id="194" weight="0.008724168217625257">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="187" target="188" id="195" weight="0.019818107108404804">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="189" target="190" id="196" weight="0.006928203079983165">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="190" target="191" id="197" weight="0.008412952980650146">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="191" target="192" id="198" weight="0.006446359906308401">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192" target="193" id="199" weight="0.006149615979286275">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="193" target="194" id="200" weight="0.005705993984891495">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="194" target="195" id="201" weight="0.006572377411388409">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="195" target="196" id="202" weight="0.0074180711792725534">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="196" target="197" id="203" weight="0.006807114160951691">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="197" target="198" id="204" weight="0.0032094830472567427">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="198" target="199" id="205" weight="0.00639079454410585">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="199" target="200" id="206" weight="0.008166318873037133">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="200" target="201" id="207" weight="0.007166889675726899">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="201" target="202" id="208" weight="0.00535877345594125">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="202" target="203" id="209" weight="0.005740763460643963">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203" target="204" id="210" weight="0.00600612747980552">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="204" target="205" id="211" weight="0.00671398089097119">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="205" target="206" id="212" weight="0.00813397917476267">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="206" target="207" id="213" weight="0.005357857900519341">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="207" target="208" id="214" weight="0.005790617212756837">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="208" target="209" id="215" weight="0.007475589897865389">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="209" target="210" id="216" weight="0.007442985991306093">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="210" target="211" id="217" weight="0.007451946171030171">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="211" target="212" id="218" weight="0.0034297260786719476">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="212" target="213" id="219" weight="0.005414101813876717">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="213" target="214" id="220" weight="0.007367288823071271">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="214" target="215" id="221" weight="0.007176969311356246">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="215" target="216" id="222" weight="0.006389383422217477">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="216" target="217" id="223" weight="0.007682904641154361">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="217" target="218" id="224" weight="0.008965068287221361">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="218" target="219" id="225" weight="0.020658654300956245">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="220" target="221" id="226" weight="0.0032422278158000008">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="221" target="222" id="227" weight="0.008778382542818958">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="222" target="223" id="228" weight="0.008447013684464372">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="223" target="224" id="229" weight="0.008491291998947987">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="224" target="225" id="230" weight="0.011916375237861557">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="225" target="226" id="231" weight="0.004358899279530979">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="226" target="227" id="232" weight="0.006821381651041019">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="227" target="228" id="233" weight="0.0065130743236503415">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="228" target="229" id="234" weight="0.007241182494909787">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="229" target="230" id="235" weight="0.006187290498824049">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="230" target="231" id="236" weight="0.005546886305056944">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="231" target="232" id="237" weight="0.005444829505572373">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="232" target="233" id="238" weight="0.005538196995527216">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="233" target="234" id="239" weight="0.004134523806290155">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="234" target="235" id="240" weight="0.00799018257972524">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="235" target="236" id="241" weight="0.006205093253638077">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="236" target="237" id="242" weight="0.005084875453058628">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="237" target="238" id="243" weight="0.0075421270047713335">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="238" target="239" id="244" weight="0.0051911756872072825">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="239" target="240" id="245" weight="0.0038666284473374336">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="240" target="241" id="246" weight="0.008718371603670476">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="241" target="242" id="247" weight="0.0032858403221401864">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="242" target="243" id="248" weight="0.0083740691349568">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="243" target="244" id="249" weight="0.0073178105537488065">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="244" target="245" id="250" weight="0.003973641723979965">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="245" target="246" id="251" weight="0.005788339652662465">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="246" target="247" id="252" weight="0.0037321378087483317">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="247" target="248" id="253" weight="0.007176714437326495">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="248" target="249" id="254" weight="0.00522613604873026">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="249" target="250" id="255" weight="0.008027729847913305">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="250" target="251" id="256" weight="0.00788042595655882">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="251" target="252" id="257" weight="0.007415524206545585">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="252" target="253" id="258" weight="0.00662050398769626">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="253" target="254" id="259" weight="0.0036165039759261343">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="254" target="255" id="260" weight="0.007336909883700605">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="255" target="256" id="261" weight="0.006515366294418549">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="256" target="257" id="262" weight="0.005255025351448655">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="257" target="258" id="263" weight="0.00415673194953042">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="258" target="259" id="264" weight="0.007764591889369492">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="259" target="260" id="265" weight="0.006871842730448114">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="260" target="261" id="266" weight="0.020364047850780245">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="262" target="263" id="267" weight="0.007936476316188651">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="263" target="264" id="268" weight="0.006909029762265026">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="264" target="265" id="269" weight="0.00711262783639987">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="265" target="266" id="270" weight="0.004454545334146681">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="266" target="267" id="271" weight="0.006957722810580706">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="267" target="268" id="272" weight="0.005780448486078261">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="268" target="269" id="273" weight="0.008931062847799758">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="269" target="270" id="274" weight="0.006116537941590032">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="270" target="271" id="275" weight="0.007967526752711274">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="271" target="272" id="276" weight="0.007206679217839199">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="272" target="273" id="277" weight="0.00556440165930737">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="273" target="274" id="278" weight="0.008384251069518695">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="274" target="275" id="279" weight="0.005646719711132952">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="275" target="276" id="280" weight="0.009124154275919465">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="276" target="277" id="281" weight="0.005464046478698395">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="277" target="278" id="282" weight="0.006678923935877447">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="278" target="279" id="283" weight="0.005136163591289102">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="279" target="280" id="284" weight="0.006584333422620301">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="280" target="281" id="285" weight="0.008487785214375465">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="281" target="282" id="286" weight="0.009759610961824124">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="282" target="283" id="287" weight="0.011567194735747265">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="283" target="284" id="288" weight="0.010742439400231">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="284" target="285" id="289" weight="0.0070680315216004">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="285" target="286" id="290" weight="0.005437135513775633">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="286" target="287" id="291" weight="0.006414300659519749">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="287" target="288" id="292" weight="0.005057449060587684">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="288" target="289" id="293" weight="0.005323519009687582">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="289" target="290" id="294" weight="0.007306675012108785">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="290" target="291" id="295" weight="0.008617811135818157">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="291" target="292" id="296" weight="0.009843215229813216">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="292" target="293" id="297" weight="0.014240786781326942">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="294" target="295" id="298" weight="0.00880307227874604">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="295" target="296" id="299" weight="0.014104554696741963">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="296" target="297" id="300" weight="0.005197655980626837">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="297" target="298" id="301" weight="0.016903319482306303">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="298" target="299" id="302" weight="0.012565384535836504">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="299" target="300" id="303" weight="0.011202678164866677">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="300" target="301" id="304" weight="0.009861541764815894">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="302" target="303" id="305" weight="0.00587234426568567">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="303" target="304" id="306" weight="0.005858609296322153">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="304" target="305" id="307" weight="0.005923956962412064">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="305" target="306" id="308" weight="0.006709753923225793">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="306" target="307" id="309" weight="0.007235368539814541">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="307" target="308" id="310" weight="0.006557907426779172">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="308" target="309" id="311" weight="0.007513604806624012">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="309" target="310" id="312" weight="0.006023050658903418">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="310" target="311" id="313" weight="0.007864282568293524">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="311" target="312" id="314" weight="0.007381720249851124">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="312" target="313" id="315" weight="0.006387681128032973">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="313" target="314" id="316" weight="0.003897312379328461">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="314" target="315" id="317" weight="0.00753003229801407">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="315" target="316" id="318" weight="0.0058198256500438025">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="316" target="317" id="319" weight="0.006263998775953734">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="317" target="318" id="320" weight="0.012224484465602389">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="319" target="320" id="321" weight="0.004020779244361802">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="320" target="321" id="322" weight="0.0069278761753691406">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="321" target="322" id="323" weight="0.0037596713145389617">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="322" target="323" id="324" weight="0.008010073558491596">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="323" target="324" id="325" weight="0.008273793667244666">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="324" target="325" id="326" weight="0.0083641304154418">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="325" target="326" id="327" weight="0.008481388851957228">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="326" target="327" id="328" weight="0.005972901744937461">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="327" target="328" id="329" weight="0.007118530043110355">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="328" target="329" id="330" weight="0.0061953242974550045">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="329" target="330" id="331" weight="0.008432295706220108">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="330" target="331" id="332" weight="0.0059805471621522145">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="331" target="332" id="333" weight="0.005572692162805216">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="332" target="333" id="334" weight="0.006059426038198024">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="333" target="334" id="335" weight="0.012342158998945816">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="335" target="336" id="336" weight="0.009158329544260432">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="336" target="337" id="337" weight="0.006946221975837124">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="337" target="338" id="338" weight="0.008200609736269623">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="338" target="339" id="339" weight="0.02362202364360586">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="340" target="341" id="340" weight="0.017482580591431582">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="10" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

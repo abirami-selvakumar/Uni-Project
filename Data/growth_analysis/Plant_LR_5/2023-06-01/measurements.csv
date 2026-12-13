@@ -1,0 +1,6 @@
+section,leaf_id,metric,value,unit
+summary,,stem_length,0.058745,m
+summary,,n_leaves,0,count
+summary,,total_skeleton_length,0.058745,m
+
+leaf,leaf_id,insertion_height_m,leaf_angle_deg,geodesic_length_m

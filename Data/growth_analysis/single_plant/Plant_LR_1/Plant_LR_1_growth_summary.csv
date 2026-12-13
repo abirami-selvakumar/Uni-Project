@@ -1,0 +1,6 @@
+plant_id,stage_label,stage_date,days_from_first,stem_length_m,n_leaves,total_leaf_length_m,mean_leaf_length_m,max_leaf_length_m,mean_insertion_height_m,mean_leaf_angle_deg,total_skeleton_length_m
+Plant_LR_1,230601pc_kinematic_calibration,2023-06-01,0,0.027628,1,0.079260,0.079260,0.079260,-0.003567,85.42,0.106888
+Plant_LR_1,230621pc_kinematic_calibration,2023-06-21,20,0.190156,6,0.586223,0.097704,0.165786,-0.037036,72.00,0.776380
+Plant_LR_1,230629_pc_kinematic_calibration,2023-06-29,28,0.323072,10,1.779915,0.177992,0.379309,-0.129496,69.59,2.102987
+Plant_LR_1,230705pc_kinematic_calibration,2023-07-05,34,0.562654,15,1.766873,0.117792,0.367314,-0.147632,58.29,2.329527
+Plant_LR_1,230711pc_kinematic_calibration,2023-07-11,40,0.587003,20,3.139130,0.156957,0.430907,-0.135202,54.16,3.726133

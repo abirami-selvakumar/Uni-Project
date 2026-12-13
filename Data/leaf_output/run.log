@@ -1,0 +1,178 @@
+=== Plant_LR_1 @ 2023-06-01
+[1] Loading & preprocessing: /home/abi/Project/Uni Project/Data/growth_analysis/Plant_LR_1/2023-06-01/_geometry_cache.las
+    Raw points: 1,995
+    Clean: 1,920 | Work: 206
+[2] Stem / leaf segmentation
+    Stem: 78 | Leaf: 102
+[3] k-NN graph
+    Nodes: 206 | Edges: 1,538
+[4] Stem centerline (Laplacian contraction)
+    Stem skeleton points: 3
+[5] Leaf cluster detection
+    Clusters: 1
+[6] Stem–leaf junctions
+    Junctions: 1
+[7] Leaf midrib skeletons (geodesic paths)
+    Leaf skeletons: 1
+[8] Smoothing skeletons
+[9] Plant skeleton graph
+    Graph nodes: 11 | edges: 10
+    Is tree: True
+[10] Measurements
+    Stem length: 0.028 m
+    Leaves: 1 | Total skeleton: 0.107 m
+    Leaf 1: insertion_height=-0.0036 m, angle=85.4 deg, geodesic_length=0.0793 m
+Outputs saved to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1/pipeline/2023-06-01
+=== Plant_LR_1 @ 2023-06-21
+[1] Loading & preprocessing: /home/abi/Project/Uni Project/Data/growth_analysis/Plant_LR_1/2023-06-21/_geometry_cache.las
+    Raw points: 17,515
+    Clean: 16,758 | Work: 2,064
+[2] Stem / leaf segmentation
+    Stem: 625 | Leaf: 1,419
+[3] k-NN graph
+    Nodes: 2,064 | Edges: 15,200
+[4] Stem centerline (Laplacian contraction)
+    Stem skeleton points: 21
+[5] Leaf cluster detection
+    Clusters: 6
+[6] Stem–leaf junctions
+    Junctions: 6
+[7] Leaf midrib skeletons (geodesic paths)
+    Leaf skeletons: 6
+[8] Smoothing skeletons
+[9] Plant skeleton graph
+    Graph nodes: 100 | edges: 99
+    Is tree: True
+[10] Measurements
+    Stem length: 0.190 m
+    Leaves: 6 | Total skeleton: 0.776 m
+    Leaf 1: insertion_height=0.0359 m, angle=88.3 deg, geodesic_length=0.1658 m
+    Leaf 2: insertion_height=-0.0371 m, angle=63.6 deg, geodesic_length=0.1460 m
+    Leaf 3: insertion_height=-0.0703 m, angle=88.5 deg, geodesic_length=0.0984 m
+    Leaf 4: insertion_height=-0.1141 m, angle=75.3 deg, geodesic_length=0.0890 m
+    Leaf 5: insertion_height=-0.1011 m, angle=56.4 deg, geodesic_length=0.0457 m
+    Leaf 6: insertion_height=0.0644 m, angle=60.0 deg, geodesic_length=0.0413 m
+Outputs saved to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1/pipeline/2023-06-21
+=== Plant_LR_1 @ 2023-06-29
+[1] Loading & preprocessing: /home/abi/Project/Uni Project/Data/growth_analysis/Plant_LR_1/2023-06-29/_geometry_cache.las
+    Raw points: 47,350
+    Clean: 47,146 | Work: 7,299
+[2] Stem / leaf segmentation
+    Stem: 998 | Leaf: 6,214
+[3] k-NN graph
+    Nodes: 7,299 | Edges: 54,154
+[4] Stem centerline (Laplacian contraction)
+    Stem skeleton points: 34
+[5] Leaf cluster detection
+    Clusters: 10
+[6] Stem–leaf junctions
+    Junctions: 10
+[7] Leaf midrib skeletons (geodesic paths)
+    Leaf skeletons: 10
+[8] Smoothing skeletons
+[9] Plant skeleton graph
+    Graph nodes: 267 | edges: 266
+    Is tree: True
+[10] Measurements
+    Stem length: 0.323 m
+    Leaves: 10 | Total skeleton: 2.103 m
+    Leaf 1: insertion_height=0.0263 m, angle=63.8 deg, geodesic_length=0.3793 m
+    Leaf 2: insertion_height=-0.0217 m, angle=51.8 deg, geodesic_length=0.2282 m
+    Leaf 3: insertion_height=-0.1467 m, angle=85.0 deg, geodesic_length=0.2652 m
+    Leaf 4: insertion_height=-0.1096 m, angle=57.3 deg, geodesic_length=0.2052 m
+    Leaf 5: insertion_height=-0.1192 m, angle=71.8 deg, geodesic_length=0.1767 m
+    Leaf 6: insertion_height=-0.2057 m, angle=43.7 deg, geodesic_length=0.1093 m
+    Leaf 7: insertion_height=-0.1307 m, angle=84.3 deg, geodesic_length=0.1453 m
+    Leaf 8: insertion_height=-0.1957 m, angle=66.9 deg, geodesic_length=0.1201 m
+    Leaf 9: insertion_height=-0.2297 m, angle=88.6 deg, geodesic_length=0.1068 m
+    Leaf 10: insertion_height=-0.1621 m, angle=82.5 deg, geodesic_length=0.0438 m
+Outputs saved to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1/pipeline/2023-06-29
+=== Plant_LR_1 @ 2023-07-05
+[1] Loading & preprocessing: /home/abi/Project/Uni Project/Data/growth_analysis/Plant_LR_1/2023-07-05/_geometry_cache.las
+    Raw points: 79,004
+    Clean: 76,332 | Work: 9,950
+[2] Stem / leaf segmentation
+    Stem: 2,104 | Leaf: 7,597
+[3] k-NN graph
+    Nodes: 9,950 | Edges: 72,592
+[4] Stem centerline (Laplacian contraction)
+    Stem skeleton points: 57
+[5] Leaf cluster detection
+    Clusters: 15
+[6] Stem–leaf junctions
+    Junctions: 15
+[7] Leaf midrib skeletons (geodesic paths)
+    Leaf skeletons: 15
+[8] Smoothing skeletons
+[9] Plant skeleton graph
+    Graph nodes: 255 | edges: 254
+    Is tree: True
+[10] Measurements
+    Stem length: 0.563 m
+    Leaves: 15 | Total skeleton: 2.330 m
+    Leaf 1: insertion_height=-0.0104 m, angle=72.2 deg, geodesic_length=0.2919 m
+    Leaf 2: insertion_height=-0.1890 m, angle=77.5 deg, geodesic_length=0.3673 m
+    Leaf 3: insertion_height=0.1820 m, angle=12.9 deg, geodesic_length=0.2807 m
+    Leaf 4: insertion_height=-0.3074 m, angle=39.8 deg, geodesic_length=0.1749 m
+    Leaf 5: insertion_height=-0.0894 m, angle=44.7 deg, geodesic_length=0.0895 m
+    Leaf 6: insertion_height=0.0892 m, angle=65.4 deg, geodesic_length=0.0553 m
+    Leaf 7: insertion_height=-0.1814 m, angle=60.0 deg, geodesic_length=0.0967 m
+    Leaf 8: insertion_height=-0.1644 m, angle=41.3 deg, geodesic_length=0.0517 m
+    Leaf 9: insertion_height=-0.1972 m, angle=84.3 deg, geodesic_length=0.0505 m
+    Leaf 10: insertion_height=-0.1414 m, angle=70.1 deg, geodesic_length=0.0751 m
+    Leaf 11: insertion_height=-0.3224 m, angle=76.7 deg, geodesic_length=0.0589 m
+    Leaf 12: insertion_height=-0.3529 m, angle=33.7 deg, geodesic_length=0.0418 m
+    Leaf 13: insertion_height=-0.1819 m, angle=88.8 deg, geodesic_length=0.0458 m
+    Leaf 14: insertion_height=-0.2354 m, angle=28.1 deg, geodesic_length=0.0519 m
+    Leaf 15: insertion_height=-0.1124 m, angle=78.9 deg, geodesic_length=0.0349 m
+Outputs saved to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1/pipeline/2023-07-05
+=== Plant_LR_1 @ 2023-07-11
+[1] Loading & preprocessing: /home/abi/Project/Uni Project/Data/growth_analysis/Plant_LR_1/2023-07-11/_geometry_cache.las
+    Raw points: 137,767
+    Clean: 133,212 | Work: 15,786
+[2] Stem / leaf segmentation
+    Stem: 1,761 | Leaf: 13,676
+[3] k-NN graph
+    Nodes: 15,786 | Edges: 115,172
+[4] Stem centerline (Laplacian contraction)
+    Stem skeleton points: 52
+[5] Leaf cluster detection
+    Clusters: 20
+[6] Stem–leaf junctions
+    Junctions: 20
+[7] Leaf midrib skeletons (geodesic paths)
+    Leaf skeletons: 20
+[8] Smoothing skeletons
+[9] Plant skeleton graph
+    Graph nodes: 461 | edges: 460
+    Is tree: True
+[10] Measurements
+    Stem length: 0.587 m
+    Leaves: 20 | Total skeleton: 3.726 m
+    Leaf 1: insertion_height=0.0113 m, angle=63.9 deg, geodesic_length=0.4309 m
+    Leaf 2: insertion_height=-0.1687 m, angle=68.6 deg, geodesic_length=0.3559 m
+    Leaf 3: insertion_height=-0.0017 m, angle=73.3 deg, geodesic_length=0.1528 m
+    Leaf 4: insertion_height=-0.0502 m, angle=28.7 deg, geodesic_length=0.3101 m
+    Leaf 5: insertion_height=-0.0422 m, angle=55.1 deg, geodesic_length=0.1596 m
+    Leaf 6: insertion_height=0.1000 m, angle=45.1 deg, geodesic_length=0.1452 m
+    Leaf 7: insertion_height=-0.2547 m, angle=42.1 deg, geodesic_length=0.1325 m
+    Leaf 8: insertion_height=-0.4127 m, angle=34.9 deg, geodesic_length=0.1731 m
+    Leaf 9: insertion_height=0.0463 m, angle=56.1 deg, geodesic_length=0.1940 m
+    Leaf 10: insertion_height=-0.1427 m, angle=41.1 deg, geodesic_length=0.1885 m
+    Leaf 11: insertion_height=0.0693 m, angle=52.0 deg, geodesic_length=0.1425 m
+    Leaf 12: insertion_height=-0.3087 m, angle=66.2 deg, geodesic_length=0.0398 m
+    Leaf 13: insertion_height=-0.2667 m, angle=48.3 deg, geodesic_length=0.1437 m
+    Leaf 14: insertion_height=-0.2427 m, angle=86.7 deg, geodesic_length=0.1104 m
+    Leaf 15: insertion_height=-0.2472 m, angle=87.4 deg, geodesic_length=0.1209 m
+    Leaf 16: insertion_height=-0.2585 m, angle=43.1 deg, geodesic_length=0.0560 m
+    Leaf 17: insertion_height=-0.4237 m, angle=61.9 deg, geodesic_length=0.0803 m
+    Leaf 18: insertion_height=0.0283 m, angle=59.8 deg, geodesic_length=0.0737 m
+    Leaf 19: insertion_height=-0.0767 m, angle=12.9 deg, geodesic_length=0.0762 m
+    Leaf 20: insertion_height=-0.0620 m, angle=56.1 deg, geodesic_length=0.0530 m
+Outputs saved to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1/pipeline/2023-07-11
+[Leaf] Tracking leaf 1 of 2023-06-01
+    2023-06-21: best match leaf 5 (cost 1.20)
+    2023-06-29: best match leaf 9 (cost 1.44)
+    2023-07-05: best match leaf 4 (cost 0.29)
+    2023-07-11: best match leaf 8 (cost 0.31)
+[Leaf] Outputs written to /home/abi/Project/Uni Project/Data/leaf_output/Plant_LR_1

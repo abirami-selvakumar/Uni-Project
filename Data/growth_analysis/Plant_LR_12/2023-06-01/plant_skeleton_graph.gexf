@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-03">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="edge_type" type="string" />
+      <attribute id="4" title="leaf_id" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="z" type="double" />
+      <attribute id="2" title="leaf_id" type="long" />
+    </attributes>
+    <nodes>
+      <node id="0" label="0">
+        <attvalues>
+          <attvalue for="0" value="stem_base" />
+          <attvalue for="1" value="-0.010317998823903336" />
+        </attvalues>
+      </node>
+      <node id="1" label="1">
+        <attvalues>
+          <attvalue for="0" value="stem_top" />
+          <attvalue for="1" value="-0.004727263521000406" />
+        </attvalues>
+      </node>
+      <node id="2" label="2">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="3" label="3">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="4" label="4">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="5" label="5">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="6" label="6">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="7" label="7">
+        <attvalues>
+          <attvalue for="0" value="leaf_midrib" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="8" label="8">
+        <attvalues>
+          <attvalue for="0" value="leaf_tip" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="0" target="1" id="0" weight="0.011829997098160527">
+        <attvalues>
+          <attvalue for="3" value="stem" />
+        </attvalues>
+      </edge>
+      <edge source="0" target="2" id="1" weight="0.02970954965363242">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="2" target="3" id="2" weight="0.003386554015120887">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="4" id="3" weight="0.007770215847181491">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="4" target="5" id="4" weight="0.0036701496937506435">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="5" target="6" id="5" weight="0.008558621379360675">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="6" target="7" id="6" weight="0.008806341407931408">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="7" target="8" id="7" weight="0.020434081069026642">
+        <attvalues>
+          <attvalue for="3" value="leaf" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

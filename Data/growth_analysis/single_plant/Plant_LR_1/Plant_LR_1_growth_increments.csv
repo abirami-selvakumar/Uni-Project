@@ -1,0 +1,5 @@
+plant_id,from_date,to_date,days,stem_length_start_m,stem_length_end_m,stem_length_growth_m,n_leaves_start,n_leaves_end,n_leaves_growth,leaf_length_start_m,leaf_length_end_m,leaf_length_growth_m
+Plant_LR_1,2023-06-01,2023-06-21,20,0.027628,0.190156,0.162528,1,6,5,0.079260,0.586223,0.506963
+Plant_LR_1,2023-06-21,2023-06-29,8,0.190156,0.323072,0.132916,6,10,4,0.586223,1.779915,1.193692
+Plant_LR_1,2023-06-29,2023-07-05,6,0.323072,0.562654,0.239582,10,15,5,1.779915,1.766873,-0.013042
+Plant_LR_1,2023-07-05,2023-07-11,6,0.562654,0.587003,0.024349,15,20,5,1.766873,3.139130,1.372257

@@ -1,0 +1,12 @@
+ply
+format binary_little_endian 1.0
+comment Created by Open3D
+element vertex 3
+property double x
+property double y
+property double z
+property uchar red
+property uchar green
+property uchar blue
+end_header
+—åÄ:ô®[¿?	P7px?`^!qİJŒ¿YòNÎ¹s8p¿t•…7Aò}?ÿA»i¯œ|¿Yòù~lözFY¿YËûwg?Õ·¾Ã¥j?Yò
